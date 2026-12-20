@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de taxas e lucro da Kirvano 2026 (7,49% + R$ 2,00)</title>
+<meta name="description" content="Calcule a taxa da Kirvano (7,49% + R$ 2,00, antecipado 9,49% + R$ 2,00 e microtransações), a comissão de afiliado, o imposto e o lucro líquido por venda.">
+<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:2rem auto;padding:0 1rem;line-height:1.5;color:#222}label{display:block;margin:.8rem 0 .2rem}input,select{width:100%;padding:.5rem;font-size:1rem;box-sizing:border-box}#r{margin-top:1.2rem;padding:1rem;background:#f4f4f4;border-radius:8px}.g{font-size:1.5rem;font-weight:700}small{color:#555}footer{margin-top:2rem;font-size:.85rem;color:#555}</style></head><body>
+<h1>Calculadora de taxas e lucro da Kirvano</h1>
+<p>Informe o preço do produto e seus custos para ver quanto sobra por venda aprovada.</p>
+<label>Plano de recebimento<select id="plano"><option value="padrao">Padrão (7,49% + R$ 2,00)</option><option value="antecipado">Com antecipação (9,49% + R$ 2,00)</option></select></label>
+<label>Preço de venda (R$)<input id="preco" type="number" step="0.01" value="97"></label>
+<label>Custo por venda, como ads ou ferramentas (R$)<input id="custo" type="number" step="0.01" value="0"></label>
+<label>Comissão de afiliado (% do preço)<input id="afiliado" type="number" step="0.1" value="0"></label>
+<label>Imposto (% do preço)<input id="imposto" type="number" step="0.1" value="0"></label>
+<label>Vendas por saque (saque de R$ 4,90; 0 para não considerar)<input id="saque" type="number" step="1" value="0"></label>
+<div id="r"></div>
+<h2>Como a Kirvano cobra</h2>
+<p>Por venda aprovada, cartão, Pix e boleto custam 7,49% mais R$ 2,00 no plano padrão, ou 9,49% mais R$ 2,00 com antecipação. Vendas acima de R$ 1,00 e abaixo de R$ 20,00 (microtransações) pagam 7,49% mais R$ 1,00; a calculadora aplica isso automaticamente no plano padrão. Venda de R$ 1,00 paga só R$ 1,00. O saque custa R$ 4,90. A Kirvano também cobra do comprador uma taxa de serviço de R$ 0,99 no checkout; ela não sai do valor da sua venda e não entra no cálculo.</p>
+<p><small>MED (R$ 10,00), chargeback (R$ 60,00), juros de parcelamento no cartão (de 8,50% em 2x a 23,00% em 12x, que você pode assumir ou repassar) e prazos de liberação não entram no cálculo. A Kirvano avisa que os valores podem mudar. Afiliado e imposto são estimativas sobre o preço.</small></p>
+<footer>Ferramenta independente, sem ligação com a Kirvano. Taxas do artigo oficial de taxas da Kirvano (central de ajuda), conferidas em 20/12/2026 (página "Taxas e prazos", atualizada em 27/10/2026); confira lá antes de precificar.</footer>
+<script src="app.js"></script></body></html>
